@@ -1,4 +1,4 @@
-# suble
+# Zed
 
 :heart: me some DiscordBotCreator. Go to https://DiscordBotCreator.muan.co/
 
